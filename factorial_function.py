@@ -1,9 +1,3 @@
-n = int(input("Enter a number: "))
-result = factorial_function(n)
-if result is not None:
-    print(f"The factorial of {n} is {result}.")
-else:
-    print("Factorial is not defined for negative numbers.")
 def factorial_function(n):
     if n < 0:
         return None
@@ -15,6 +9,13 @@ def factorial_function(n):
         product *= i
     return product
 
+
+n = int(input("Enter a number: "))
+result = factorial_function(n)
+if result is not None:
+    print(f"The factorial of {n} is {result}.")
+else:
+    print("Factorial is not defined for negative numbers.")
 
 for n in range(1, 6):  # testing
     result = factorial_function(n)
